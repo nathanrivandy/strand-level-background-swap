@@ -1,0 +1,3 @@
+Method,ms/frame,FPS,Mean flicker (0-255),Flicker p95,% soft-edge pixels
+rembg (u2net_human_seg),72.7,13.76,8.06,17.14,2.93
+MatAnyone 2,125.01,8.0,5.51,9.2,4.38

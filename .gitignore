@@ -1,0 +1,18 @@
+# Model weights and cloned repos (downloaded by the notebook)
+*.pth
+*.safetensors
+*.onnx
+MatAnyone2/
+pretrained_models/
+
+# Raw stock inputs (link to Pexels instead of redistributing)
+inputs/
+
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
